@@ -1,3 +1,10 @@
-Финансовое приложение для помощи накопления средств.
-#Технологии
-язык: kotlin, python, Room
+## Технологии
+
+'''mermaid
+graph TD
+   App[Приложение] --> Lang[Kotlin]
+   App --> DB[Room]
+   App --> UI[Jetpack Compose]
+'''
+-**Язык:** Kotlin
+-**БД:** Room
